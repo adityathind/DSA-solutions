@@ -217,6 +217,7 @@ Leetcode problems solving
 | [0155-min-stack](https://github.com/adityathind/DSA-solutions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/adityathind/DSA-solutions/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/adityathind/DSA-solutions/tree/master/0682-baseball-game) |
+| [0901-online-stock-span](https://github.com/adityathind/DSA-solutions/tree/master/0901-online-stock-span) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -229,4 +230,13 @@ Leetcode problems solving
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/adityathind/DSA-solutions/tree/master/0155-min-stack) |
+| [0901-online-stock-span](https://github.com/adityathind/DSA-solutions/tree/master/0901-online-stock-span) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/adityathind/DSA-solutions/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/adityathind/DSA-solutions/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
