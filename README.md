@@ -27,6 +27,7 @@ Leetcode problems solving
 | [0560-subarray-sum-equals-k](https://github.com/adityathind/DSA-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/adityathind/DSA-solutions/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0682-baseball-game](https://github.com/adityathind/DSA-solutions/tree/master/0682-baseball-game) |
+| [0735-asteroid-collision](https://github.com/adityathind/DSA-solutions/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/adityathind/DSA-solutions/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/adityathind/DSA-solutions/tree/master/0881-boats-to-save-people) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/adityathind/DSA-solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -155,6 +156,7 @@ Leetcode problems solving
 | ------- |
 | [0054-spiral-matrix](https://github.com/adityathind/DSA-solutions/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/adityathind/DSA-solutions/tree/master/0682-baseball-game) |
+| [0735-asteroid-collision](https://github.com/adityathind/DSA-solutions/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/adityathind/DSA-solutions/tree/master/0867-transpose-matrix) |
 ## Sliding Window
 |  |
@@ -217,6 +219,7 @@ Leetcode problems solving
 | [0155-min-stack](https://github.com/adityathind/DSA-solutions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/adityathind/DSA-solutions/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/adityathind/DSA-solutions/tree/master/0682-baseball-game) |
+| [0735-asteroid-collision](https://github.com/adityathind/DSA-solutions/tree/master/0735-asteroid-collision) |
 | [0901-online-stock-span](https://github.com/adityathind/DSA-solutions/tree/master/0901-online-stock-span) |
 ## Divide and Conquer
 |  |
